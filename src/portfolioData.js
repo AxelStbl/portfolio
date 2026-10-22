@@ -135,7 +135,11 @@ export const portfolioData = {
     },
 
     footer: {
-      text: "ADNS Intelligence © 2025 · Remote — France & International"
+      text: "ADNS Intelligence © 2025 · Remote — France & International",
+      projectsLabel: "Also published by ADNS Intelligence:",
+      projects: [
+        { name: "Obligations Anti-blanchiment", url: "https://obligations-antiblanchiment.fr/", description: "anti-money-laundering obligations for French real estate professionals" }
+      ]
     }
   },
 
@@ -272,7 +276,11 @@ export const portfolioData = {
     },
 
     footer: {
-      text: "ADNS Intelligence © 2025 · Remote — France & International"
+      text: "ADNS Intelligence © 2025 · Remote — France & International",
+      projectsLabel: "Également édité par ADNS Intelligence :",
+      projects: [
+        { name: "Obligations Anti-blanchiment", url: "https://obligations-antiblanchiment.fr/", description: "les obligations LCB-FT des professionnels de l'immobilier" }
+      ]
     }
   }
 };
