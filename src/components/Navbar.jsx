@@ -2,24 +2,13 @@ import { useState, useEffect } from 'react';
 
 const sectionLinks = {
   en: [
-    { label: 'Services', href: '#services' },
-    { label: 'Method', href: '#method' },
-    { label: 'Impact', href: '#metrics' },
-    { label: 'FAQ', href: '#faq' },
-    { label: 'Contact', href: '#contact' },
+    { label: 'About', href: '#about' },
+    { label: 'Topics', href: '#topics' },
   ],
   fr: [
-    { label: 'Services', href: '#services' },
-    { label: 'Méthode', href: '#method' },
-    { label: 'Impact', href: '#metrics' },
-    { label: 'FAQ', href: '#faq' },
-    { label: 'Contact', href: '#contact' },
+    { label: 'À propos', href: '#about' },
+    { label: 'Sujets', href: '#topics' },
   ],
-};
-
-const cta = {
-  en: 'Book a Call',
-  fr: 'Prendre RDV',
 };
 
 export default function Navbar({ language, setLanguage }) {
@@ -59,7 +48,7 @@ export default function Navbar({ language, setLanguage }) {
           ))}
         </div>
 
-        {/* Right side: lang toggle + CTA */}
+        {/* Right side: lang toggle */}
         <div className="hidden lg:flex items-center gap-3 shrink-0">
           <div className="flex text-xs rounded-lg overflow-hidden border border-gray-700">
             <button
@@ -79,15 +68,6 @@ export default function Navbar({ language, setLanguage }) {
               EN
             </button>
           </div>
-
-          <a
-            href="https://calendly.com/adns-intelligence"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="px-4 py-2 bg-blue-500 hover:bg-blue-600 text-white text-sm font-semibold rounded-lg transition-colors"
-          >
-            {cta[language]}
-          </a>
         </div>
 
         {/* Mobile hamburger */}
@@ -121,14 +101,6 @@ export default function Navbar({ language, setLanguage }) {
             <button onClick={() => setLanguage('fr')} className={`text-xs px-3 py-1.5 rounded border border-gray-700 ${language === 'fr' ? 'text-white bg-blue-500 border-blue-500' : 'text-gray-400'}`}>FR</button>
             <button onClick={() => setLanguage('en')} className={`text-xs px-3 py-1.5 rounded border border-gray-700 ${language === 'en' ? 'text-white bg-blue-500 border-blue-500' : 'text-gray-400'}`}>EN</button>
           </div>
-          <a
-            href="https://calendly.com/adns-intelligence"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="w-full text-center px-4 py-2 bg-blue-500 text-white text-sm font-semibold rounded-lg"
-          >
-            {cta[language]}
-          </a>
         </div>
       )}
     </nav>

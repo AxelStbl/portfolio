@@ -25,24 +25,16 @@ export default function Hero({ language }) {
             {hero.tagline}
           </h1>
 
-          <blockquote className="text-gray-400 italic mb-10 leading-relaxed max-w-lg">
-            &ldquo;{hero.quote}&rdquo;
-          </blockquote>
+          <p className="text-gray-400 mb-10 leading-relaxed max-w-lg">
+            {hero.intro}
+          </p>
 
           <div className="flex flex-wrap gap-4">
             <a
-              href="https://calendly.com/adns-intelligence"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="px-8 py-3 bg-blue-500 hover:bg-blue-600 text-white rounded-lg font-semibold transition-colors"
-            >
-              {hero.cta.primary}
-            </a>
-            <a
-              href="#services"
+              href="#about"
               className="px-8 py-3 border border-gray-600 hover:border-gray-400 text-gray-300 hover:text-white rounded-lg font-semibold transition-colors"
             >
-              {hero.cta.secondary}
+              {hero.cta}
             </a>
           </div>
         </div>
