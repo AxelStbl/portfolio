@@ -1,1 +1,17 @@
 @import "tailwindcss";
+@import "@fontsource-variable/red-hat-display";
+@import "@fontsource-variable/red-hat-text";
+
+@theme {
+  --font-display: "Red Hat Display Variable", system-ui, sans-serif;
+  --font-sans: "Red Hat Text Variable", system-ui, sans-serif;
+  --color-brand: #0a4bff;
+  --color-spark: #19dcff;
+  --color-ink: #07163f;
+
+  /* Hero pixels dropping into place */
+  --animate-settle: settle 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
+  @keyframes settle {
+    from { opacity: 0; transform: translateY(-3px); }
+  }
+}

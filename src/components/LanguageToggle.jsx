@@ -1,26 +1,24 @@
+const languages = [
+  { code: 'fr', label: 'Français' },
+  { code: 'en', label: 'English' },
+];
+
 export default function LanguageToggle({ language, setLanguage }) {
   return (
-    <div className="fixed top-4 right-4 z-50 flex gap-2">
-      <button
-        onClick={() => setLanguage('en')}
-        className={`px-4 py-2 rounded font-semibold ${
-          language === 'en'
-            ? 'bg-blue-500 text-white'
-            : 'bg-gray-700 text-gray-300 hover:bg-gray-600'
-        }`}
-      >
-        EN
-      </button>
-      <button
-        onClick={() => setLanguage('fr')}
-        className={`px-4 py-2 rounded font-semibold ${
-          language === 'fr'
-            ? 'bg-blue-500 text-white'
-            : 'bg-gray-700 text-gray-300 hover:bg-gray-600'
-        }`}
-      >
-        FR
-      </button>
+    <div className="flex gap-1">
+      {languages.map(({ code, label }) => (
+        <button
+          key={code}
+          onClick={() => setLanguage(code)}
+          aria-label={label}
+          aria-pressed={language === code}
+          className={`px-3 py-2 text-sm font-semibold uppercase cursor-pointer transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white ${
+            language === code ? 'bg-white text-brand' : 'text-white hover:bg-white/15'
+          }`}
+        >
+          {code}
+        </button>
+      ))}
     </div>
   );
 }

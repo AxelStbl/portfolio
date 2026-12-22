@@ -1,9 +1,9 @@
 import { useState, useEffect } from 'react';
 import { Analytics } from '@vercel/analytics/react';
-import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import About from './components/About';
 import Topics from './components/Topics';
+import Project from './components/Project';
 import Footer from './components/Footer';
 import { getContent } from './portfolioData';
 
@@ -18,11 +18,13 @@ export default function App() {
   }, [language]);
 
   return (
-    <div className="bg-gray-950 text-white min-h-screen">
-      <Navbar language={language} setLanguage={setLanguage} />
-      <Hero language={language} />
-      <About language={language} />
-      <Topics language={language} />
+    <div className="bg-white text-ink font-sans min-h-screen">
+      <Hero language={language} setLanguage={setLanguage} />
+      <main>
+        <Project language={language} />
+        <About language={language} />
+        <Topics language={language} />
+      </main>
       <Footer language={language} />
       <Analytics />
     </div>

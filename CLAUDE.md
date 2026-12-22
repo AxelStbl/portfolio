@@ -1,12 +1,12 @@
 # ADNS Intelligence — Website
 
-Single-page portfolio for **ADNS Intelligence**, a French/English AI & Data consultancy.
+Single-page personal site (French/English) under the **ADNS Intelligence** name. No services, pricing, booking or client claims.
 Built with **React 19 + Vite + Tailwind CSS v4**, deployed on **Vercel** via GitHub auto-deploy (root directory set to `website/`).
 
 ## Structure
 
 - `src/portfolioData.js` — single source of truth for all bilingual (EN/FR) content
-- `src/components/` — one file per section: Hero, About, Services, Metrics, Methodology, FAQ, Contact, Footer, Navbar, LanguageToggle
+- `src/components/` — one file per section: Hero, Navbar, LanguageToggle, PixelEdge, About, Topics, Project, Footer
 - `public/` — static assets (logo, robots.txt, sitemap.xml)
 
 ## Commands
