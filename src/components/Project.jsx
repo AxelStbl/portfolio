@@ -48,7 +48,7 @@ export default function Project({ language }) {
                   width="1920"
                   height="1200"
                   loading="lazy"
-                  className="h-[62svh] w-full object-cover object-top"
+                  className="h-auto max-h-[62svh] w-full object-cover object-top"
                 />
               </picture>
             </figure>
